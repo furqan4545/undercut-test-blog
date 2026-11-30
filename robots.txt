@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://furqan4545.github.io/undercut-test-blog/sitemap.xml
